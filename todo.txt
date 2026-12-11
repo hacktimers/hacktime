@@ -1,0 +1,7 @@
+- create webring - done
+- add needed pages - almost done, blog, code of conduct etc left
+- add and make mascots and stickers - 
+- make api for several tasks
+- host our portfolio on our domains 
+- make socials
+- add social links
